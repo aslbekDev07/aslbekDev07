@@ -9,7 +9,7 @@
 </a>
 
 <p>
-<a href="https://www.linkedin.com/in/asilbek-suvonov-31131a373"><img src="https://img.shields.io/badge/LinkedIn-0B1530?style=for-the-badge&logoColor=60A5FA" alt="LinkedIn" /></a>&nbsp;<a href="mailto:asilbeksuvonov43@gmail.com"><img src="https://img.shields.io/badge/Email-0B1530?style=for-the-badge&logo=gmail&logoColor=60A5FA" alt="Email" /></a>&nbsp;<a href="https://t.me/aslbekDev_07"><img src="https://img.shields.io/badge/Telegram-0B1530?style=for-the-badge&logo=telegram&logoColor=60A5FA" alt="Telegram" /></a>
+<a href="https://www.linkedin.com/in/asilbek-suvonov-31131a373"><img src="https://img.shields.io/badge/LinkedIn-0B1530?style=for-the-badge&logoColor=60A5FA" alt="LinkedIn" /></a>&nbsp;<a href="mailto:asilbeksuvonov43@gmail.com"><img src="https://img.shields.io/badge/Email-0B1530?style=for-the-badge&logo=gmail&logoColor=60A5FA" alt="Email" /></a>&nbsp;<a href="https://t.me/aslbekDev_01"><img src="https://img.shields.io/badge/Telegram-0B1530?style=for-the-badge&logo=telegram&logoColor=60A5FA" alt="Telegram" /></a>
 </p>
 
 </div>
@@ -149,8 +149,8 @@ React · Next.js · TypeScript
 </td>
 <td width="33%" align="center" valign="top">
 <br />
-<a href="https://t.me/aslbekDev_07"><img src="https://img.shields.io/badge/Telegram-0B1530?style=for-the-badge&logo=telegram&logoColor=60A5FA" alt="Telegram" /></a>
-<br /><sub>@aslbekDev_07</sub>
+<a href="https://t.me/aslbekDev_01"><img src="https://img.shields.io/badge/Telegram-0B1530?style=for-the-badge&logo=telegram&logoColor=60A5FA" alt="Telegram" /></a>
+<br /><sub>@aslbekDev_01</sub>
 <br /><br />
 </td>
 </tr>
