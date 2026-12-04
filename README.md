@@ -63,31 +63,35 @@ React · Next.js · TypeScript
 <table>
 <tr>
 <td width="150"><sub><code>LANGUAGES</code></sub></td>
-<td><img src="https://skillicons.dev/icons?i=ts,js,html,css&theme=dark" height="44" alt="TypeScript, JavaScript, HTML, CSS" /></td>
+<td><img src="./svg/stack-languages.svg" alt="TypeScript, JavaScript, HTML5, CSS3" /></td>
 </tr>
 <tr>
 <td><sub><code>FRAMEWORKS</code></sub></td>
-<td><img src="https://skillicons.dev/icons?i=react,nextjs,vite&theme=dark" height="44" alt="React, Next.js, Vite" /><br /><sub>+ React Native</sub></td>
+<td><img src="./svg/stack-frameworks.svg" alt="React, Next.js, React Native, Vite" /></td>
 </tr>
 <tr>
 <td><sub><code>STATE &amp; DATA</code></sub></td>
-<td><img src="https://skillicons.dev/icons?i=redux&theme=dark" height="44" alt="Redux Toolkit" /><br /><sub>Redux Toolkit · TanStack Query · Zustand · Axios · REST APIs · i18n</sub></td>
+<td><img src="./svg/stack-data.svg" alt="Redux Toolkit, TanStack Query, Zustand, Axios, i18next" /></td>
 </tr>
 <tr>
 <td><sub><code>STYLING</code></sub></td>
-<td><img src="https://skillicons.dev/icons?i=tailwind,sass,bootstrap&theme=dark" height="44" alt="Tailwind CSS, Sass, Bootstrap" /><br /><sub>+ Ant Design</sub></td>
+<td><img src="./svg/stack-styling.svg" alt="Tailwind CSS, Ant Design, Sass, Bootstrap" /></td>
 </tr>
 <tr>
-<td><sub><code>BACKEND</code></sub></td>
-<td><img src="https://skillicons.dev/icons?i=nodejs,postgres,prisma&theme=dark" height="44" alt="Node.js, PostgreSQL, Prisma" /><br /><sub>Working knowledge</sub></td>
+<td><sub><code>BACKEND</code></sub><br /><sub>working knowledge</sub></td>
+<td><img src="./svg/stack-backend.svg" alt="Node.js, PostgreSQL, Prisma (working knowledge)" /></td>
 </tr>
 <tr>
 <td><sub><code>DEPLOYMENT</code></sub></td>
-<td><img src="https://skillicons.dev/icons?i=vercel,firebase,docker,nginx&theme=dark" height="44" alt="Vercel, Firebase, Docker, Nginx" /><br /><sub>+ VPS · PM2 · SSL (Certbot)</sub></td>
+<td><img src="./svg/stack-deployment.svg" alt="Vercel, Firebase, Docker, Nginx, DigitalOcean, PM2, Certbot SSL" /></td>
 </tr>
 <tr>
 <td><sub><code>TOOLING</code></sub></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode&theme=dark" height="44" alt="Git, GitHub, Postman, Figma, VS Code" /><br /><sub>AI-assisted development with Claude, OpenAI Codex and Google Gemini</sub></td>
+<td><img src="./svg/stack-tooling.svg" alt="Git, GitHub, Postman, Figma, VS Code" /></td>
+</tr>
+<tr>
+<td><sub><code>AI TOOLS</code></sub></td>
+<td><img src="./svg/stack-ai.svg" alt="Claude, OpenAI Codex, Gemini" /></td>
 </tr>
 </table>
 
