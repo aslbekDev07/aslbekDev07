@@ -5,7 +5,7 @@
 <br />
 
 <a href="https://github.com/aslbekDev07">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=3200&pause=1400&color=60A5FA&center=true&vCenter=true&width=620&height=32&lines=Frontend+Software+Engineer;React+%C2%B7+Next.js+%C2%B7+TypeScript;Building+modern%2C+scalable+web+applications" alt="Frontend Software Engineer · React · Next.js · TypeScript" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=3200&pause=1400&color=60A5FA&center=true&vCenter=true&width=640&height=32&lines=Frontend+Software+Engineer;React+%C2%B7+Next.js+%C2%B7+TypeScript;CRM+%C2%B7+ERP+%C2%B7+Marketplaces+%C2%B7+Dashboards;Building+modern%2C+scalable+web+applications" alt="Frontend Software Engineer · React · Next.js · TypeScript" />
 </a>
 
 <p>
@@ -22,11 +22,11 @@
 <tr>
 <td width="62%" valign="top">
 
-I'm a **Frontend Software Engineer** at **Automatic Technology Solutions LLC**, working between Karshi and Tashkent, Uzbekistan.
+I'm a **Frontend Software Engineer** with **2+ years** of experience building production web applications with **React**, **Next.js** and **TypeScript**. I currently work at **Automatic Technology Solutions**, where I've contributed to 15+ company projects.
 
-I build modern, scalable web applications with **React**, **Next.js** and **TypeScript** — interfaces that feel fast, read clearly and stay easy to change as the product grows.
+Most of what I build runs real businesses: **CRM and ERP systems, marketplaces and dashboards**. Day to day that means reusable component systems, REST API integration, authentication with role-based access control, and performance work like request caching, lazy loading and code splitting. I also support production deployments and keep live applications running.
 
-I care about the details users never notice when they're right: consistent spacing, predictable state, accessible markup and code a teammate can pick up without a walkthrough.
+I care about the details users never notice when they're right: consistent spacing, predictable state, accessible markup, and code a teammate can pick up without a walkthrough.
 
 </td>
 <td width="38%" valign="top">
@@ -35,7 +35,10 @@ I care about the details users never notice when they're right: consistent spaci
 Frontend Software Engineer
 
 <sub><code>COMPANY</code></sub><br />
-Automatic Technology Solutions LLC
+Automatic Technology Solutions
+
+<sub><code>EXPERIENCE</code></sub><br />
+2+ years · 15+ company projects
 
 <sub><code>BASED IN</code></sub><br />
 Karshi · Tashkent, Uzbekistan
@@ -49,64 +52,71 @@ React · Next.js · TypeScript
 
 <br />
 
-<img src="./svg/section-02.svg" width="100%" alt="02 — Tech Stack" />
+<img src="./svg/section-02.svg" width="100%" alt="02 — Experience" />
+
+<img src="./svg/experience.svg" width="100%" alt="Frontend Software Engineer at Automatic Technology Solutions (Jul 2025 – Present) · Frontend Developer at OneMeet (May – Aug 2025) · Frontend Developer at IT Klaster Academy (Nov 2024 – Jul 2025)" />
+
+<br />
+
+<img src="./svg/section-03.svg" width="100%" alt="03 — Tech Stack" />
 
 <table>
 <tr>
-<td width="140"><sub><code>LANGUAGES</code></sub></td>
+<td width="150"><sub><code>LANGUAGES</code></sub></td>
 <td><img src="https://skillicons.dev/icons?i=ts,js,html,css&theme=dark" height="44" alt="TypeScript, JavaScript, HTML, CSS" /></td>
 </tr>
 <tr>
 <td><sub><code>FRAMEWORKS</code></sub></td>
-<td><img src="https://skillicons.dev/icons?i=react,nextjs,vite&theme=dark" height="44" alt="React, Next.js, Vite" /></td>
+<td><img src="https://skillicons.dev/icons?i=react,nextjs,vite&theme=dark" height="44" alt="React, Next.js, Vite" /><br /><sub>+ React Native</sub></td>
+</tr>
+<tr>
+<td><sub><code>STATE &amp; DATA</code></sub></td>
+<td><img src="https://skillicons.dev/icons?i=redux&theme=dark" height="44" alt="Redux Toolkit" /><br /><sub>Redux Toolkit · TanStack Query · Zustand · Axios · REST APIs · i18n</sub></td>
 </tr>
 <tr>
 <td><sub><code>STYLING</code></sub></td>
-<td><img src="https://skillicons.dev/icons?i=tailwind,sass,bootstrap,pug&theme=dark" height="44" alt="Tailwind CSS, Sass, Bootstrap, Pug" /></td>
+<td><img src="https://skillicons.dev/icons?i=tailwind,sass,bootstrap&theme=dark" height="44" alt="Tailwind CSS, Sass, Bootstrap" /><br /><sub>+ Ant Design</sub></td>
+</tr>
+<tr>
+<td><sub><code>BACKEND</code></sub></td>
+<td><img src="https://skillicons.dev/icons?i=nodejs,postgres,prisma&theme=dark" height="44" alt="Node.js, PostgreSQL, Prisma" /><br /><sub>Working knowledge</sub></td>
+</tr>
+<tr>
+<td><sub><code>DEPLOYMENT</code></sub></td>
+<td><img src="https://skillicons.dev/icons?i=vercel,firebase,docker,nginx&theme=dark" height="44" alt="Vercel, Firebase, Docker, Nginx" /><br /><sub>+ VPS · PM2 · SSL (Certbot)</sub></td>
 </tr>
 <tr>
 <td><sub><code>TOOLING</code></sub></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,npm,vscode,figma&theme=dark" height="44" alt="Git, GitHub, npm, VS Code, Figma" /></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode&theme=dark" height="44" alt="Git, GitHub, Postman, Figma, VS Code" /><br /><sub>AI-assisted development with Claude, OpenAI Codex and Google Gemini</sub></td>
 </tr>
 </table>
 
 <br />
 
-<img src="./svg/section-03.svg" width="100%" alt="03 — Featured Work" />
+<img src="./svg/section-04.svg" width="100%" alt="04 — Featured Projects" />
 
-<img src="./svg/work.svg" width="100%" alt="Frontend Software Engineer at Automatic Technology Solutions LLC — production work lives in private repositories" />
+<p align="center">
+<a href="https://amaar.uz/"><img src="./svg/project-01.svg" width="49%" alt="Amaar Marketplace — multi-vendor e-commerce platform · React, TypeScript, Ant Design, Redux, i18n" /></a>
+<a href="https://ats.amaar.uz/login"><img src="./svg/project-02.svg" width="49%" alt="ATS CRM — project and workflow management system · React, TypeScript, Tailwind CSS, React Query" /></a>
+</p>
+<p align="center">
+<a href="https://control-smart-city.uybos.uz/uz/login"><img src="./svg/project-03.svg" width="49%" alt="Smart City Dashboard — urban infrastructure monitoring · React, TypeScript, Chart.js, Leaflet" /></a>
+<a href="https://cugrandeeducation.uz/"><img src="./svg/project-04.svg" width="49%" alt="CU Grande Education — multilingual education platform · Next.js, React, TypeScript" /></a>
+</p>
+<p align="center">
+<a href="https://avtoyon.uz/"><img src="./svg/project-05.svg" width="49%" alt="Avto CRM — auto-parts store management system · React, TypeScript" /></a>
+<img src="./svg/project-06.svg" width="49%" alt="StadionTop — online stadium booking platform · React, TypeScript" />
+</p>
+<p align="center">
+<a href="https://www.ats-systems.net/"><img src="./svg/project-07.svg" width="49%" alt="ATS corporate website · React, TypeScript, Tailwind CSS" /></a>
+<a href="https://qaldirgochmed.uz/uz"><img src="./svg/project-08.svg" width="49%" alt="Qaldirg'och Med Clinic — medical centre website · React, TypeScript" /></a>
+</p>
 
-> [!NOTE]
-> My day-to-day work is in private company repositories, so it isn't listed here. Public projects will be featured in this section as they're released.
-
-<!--
-  Project card template — duplicate a row per public repository.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [project-name](https://github.com/aslbekDev07/project-name)
-One-sentence description of what it does and who it's for.
-
-<sub><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></sub>
-
-</td>
-<td width="50%" valign="top">
-
-### [project-name](https://github.com/aslbekDev07/project-name)
-One-sentence description of what it does and who it's for.
-
-<sub><code>React</code> <code>Vite</code></sub>
-
-</td>
-</tr>
-</table>
--->
+<p align="center"><sub>These are production products whose source code is private, so each card links to the live site.</sub></p>
 
 <br />
 
-<img src="./svg/section-04.svg" width="100%" alt="04 — GitHub Activity" />
+<img src="./svg/section-05.svg" width="100%" alt="05 — GitHub Activity" />
 
 <div align="center">
 
@@ -121,7 +131,7 @@ One-sentence description of what it does and who it's for.
 
 <br />
 
-<img src="./svg/section-05.svg" width="100%" alt="05 — Contact" />
+<img src="./svg/section-06.svg" width="100%" alt="06 — Contact" />
 
 <table>
 <tr>

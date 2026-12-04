@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-labelledby="t">
+  <title id="t">StadionTop — Find stadiums, compare prices, pick a time slot and book online, with search and filtering.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1A38"/><stop offset="1" stop-color="#070D1F"/></linearGradient>
+    <radialGradient id="glow" cx="1" cy="0" r="0.7"><stop offset="0" stop-color="#2563EB" stop-opacity="0.28"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></linearGradient>
+    <clipPath id="c"><rect width="600" height="360" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="600" height="360" fill="url(#bg)"/>
+    <rect width="600" height="360" fill="url(#glow)"/>
+    <rect width="360" height="2" fill="url(#top)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="599" height="359" rx="19.5" fill="none" stroke="#1E2B4D"/>
+  <text x="40" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" letter-spacing="1.6" fill="#60A5FA">BOOKING PLATFORM</text>
+  <text x="560" y="54" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#334155">06</text>
+  <text x="40" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.5" fill="#F8FAFC">StadionTop</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" fill="#94A3B8">
+    <text x="40" y="150">Find stadiums, compare prices, pick a time slot</text>
+    <text x="40" y="180">and book online, with search and filtering.</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#BFDBFE">
+    <rect x="40" y="256" width="69" height="30" rx="15" fill="#0F2150" stroke="#1D4ED8" stroke-opacity="0.45"/><text x="74.5" y="276" text-anchor="middle">React</text><rect x="117" y="256" width="112" height="30" rx="15" fill="#0F2150" stroke="#1D4ED8" stroke-opacity="0.45"/><text x="173.0" y="276" text-anchor="middle">TypeScript</text><rect x="237" y="256" width="94" height="30" rx="15" fill="#0F2150" stroke="#1D4ED8" stroke-opacity="0.45"/><text x="284.0" y="276" text-anchor="middle">REST API</text>
+  </g>
+  <rect x="40" y="304" width="520" height="1" fill="#1E2B4D"/>
+  <text x="40" y="330" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#64748B">Not publicly deployed</text>
+</svg>
