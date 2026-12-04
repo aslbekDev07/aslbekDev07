@@ -1,130 +1,151 @@
+<div align="center">
 
+<img src="./svg/hero.svg" width="100%" alt="Asilbek Suvonov — Frontend Software Engineer · Karshi · Tashkent, Uzbekistan" />
 
-<!-- <img src="./svg/asilbek.svg"> -->
+<br />
 
-<!-- # ___Hi, I’m Asilbek___ 👋 -->
-<!-- ---
-## ___Technology && languages___
+<a href="https://github.com/aslbekDev07">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=3200&pause=1400&color=60A5FA&center=true&vCenter=true&width=620&height=32&lines=Frontend+Software+Engineer;React+%C2%B7+Next.js+%C2%B7+TypeScript;Building+modern%2C+scalable+web+applications" alt="Frontend Software Engineer · React · Next.js · TypeScript" />
+</a>
 
-
-
-
-<div>
-    <img src="./img/file_type_html_icon_130541.png" title="html5">
-    <img src="./img/file_type_css_icon_130661.png" title="css" >
-    <img src="./img/file_type_js_official_icon_130509.png" title="javascript">
-</div>
-
----
-
-##  ___Frameworks && Library___
-
-<div>
-    <img src="./img/file_type_pug_icon_130225.png" title="pug">
-    <img src="./img/sass_original_logo_icon_146350.png" title="sass/scss">
-    <img src="./img/bootstrap_plain_logo_icon_146619.png" title="Bootstrap">
-    <img src="./img/file_type_tailwind_icon_130128.png" title="Tailwind css">
-</div>
-
----
-
-##  ___Frameworks && Library___
-
-<div>
-    <img src="./img/github_alt_macos_bigsur_icon_190138.png" title="github">
-    <img src="./img/git_scm_logo_icon_170096.png" title="git">
-    <img src="./img/figma_logo_icon_170157.png" title="figma">
-</div> -->
-
-
-
-
-
-<div align=center>
-
- <!-- <img src="./svg/asilbek.svg"> -->
-
- <!-- --- -->
-
- <!-- # ___Hi there, I'm___ [***Asilbek***](https://t.me/aslbek_07) <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px" height="35px">  -->
-
-
- <!-- <img src="https://readme-typing-svg.demolab.com/?lines=Hi%20there,%20I'm%20Asilbek&font=Fira%20Code&center=true&width=450&height=45&color=fff53a&vCenter=true&pause=1000&size=35"/>  -->
- <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&&color=fff53a&lines=Hi+There!+👋;+I'm+Asilbek!;Frontend+Developer" />
-
- <!-- <img alt="line gify" width="100%" src="./gif/line-neon.gif" />  -->
-
- <!-- <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px" height="35px"> -->
- 
-  <!-- <img src="https://readme-typing-svg.demolab.com/?lines=How%20to%20contact%20me:&font=Fira%20Code&center=true&width=700&height=45&color=fff53a&vCenter=true&pause=1000&size=30"/> -->
-
- <!-- ## ___How to contact me:___<br> -->
- <!-- <a href="https://t.me/aslbek_07"><img src="https://img.shields.io/badge/telegram-1DA1F2?style=for-the-badge&logo=telegram&logoColor=white,https://t.me/aslbek_07">
- <a href="https://www.instagram.com/1_aslbek_07" ><img src="https://img.shields.io/badge/instagram-black?style=for-the-badge&logo=instagram&logoColor=white">
- <a href="https://asilbeksuvonov43@gmail.com" ><img src="https://img.shields.io/badge/gmail-orange?style=for-the-badge&logo=gmail&logoColor=white">
- <a href="https://www.facebook.com/aslbek07"><img src="https://img.shields.io/badge/facebook-g?style=for-the-badge&logo=facebook&logoColor=white"> -->
-
-<!-- ___<h2>💬 Let's Connect 💬</h2>___
-
- ___👇 Click the badges below to connect 👇___ -->
- 
- <!-- <img alt="line gify" width="100%" src="./gif/line-neon.gif" /> -->
-
- 
-<!-- ___<h2><b>⚡️Technologies & Languages ⚡️</b></h2>___ -->
- <!-- <img src="https://readme-typing-svg.demolab.com/?lines=⚡️%20Technologies%20and%20Languages:&font=Fira%20Code&center=true&width=700&height=45&color=fff53a&vCenter=true&pause=1000&size=30"/> -->
- <!-- <img src="https://skillicons.dev/icons?i=html,css,js,md,notion,svg,vscode,sublime,atom"> -->
- 
- 
- <!-- ![My Skills](https://skillicons.dev/icons?i=html,css,js,md,notion,svg,vscode,sublime,atom) -->
-
-
-
-<!-- ___<h2><b>🚀 Frameworks & Library🚀 </b></h2>___ -->
- 
- <!-- <img src="https://readme-typing-svg.demolab.com/?lines=🚀%20Frameworks%20and%20Library:&font=Fira%20Code&center=true&width=700&height=45&color=fff53a&vCenter=true&pause=1000&size=30"/> -->
- <!-- <img src="https://skillicons.dev/icons?i=git,nodejs,pug,sass,npm,bootstrap,tailwind,github,htmx,figma"> -->
- 
-
- 
- <!-- ![My Skills](https://skillicons.dev/icons?i=git,nodejs,pug,sass,npm,bootstrap,tailwind,github,htmx,figma) -->
- 
- <!-- <img alt="line gify" width="100%" src="./gif/line-neon.gif" /> -->
-
- <!-- <img width="100%" src="./gif/Skills_Animation_Dark.gif"> -->
+<p>
+<a href="https://www.linkedin.com/in/asilbek-suvonov-31131a373"><img src="https://img.shields.io/badge/LinkedIn-0B1530?style=for-the-badge&logoColor=60A5FA" alt="LinkedIn" /></a>&nbsp;<a href="mailto:asilbeksuvonov43@gmail.com"><img src="https://img.shields.io/badge/Email-0B1530?style=for-the-badge&logo=gmail&logoColor=60A5FA" alt="Email" /></a>&nbsp;<a href="https://t.me/aslbekDev_07"><img src="https://img.shields.io/badge/Telegram-0B1530?style=for-the-badge&logo=telegram&logoColor=60A5FA" alt="Telegram" /></a>
+</p>
 
 </div>
 
- ## 👨‍💻 About Me
+<br />
 
- - I am a Frontend developer who strives for continuous growth.
- - I work as a Frontend Developer at **Automatic Technology Solutions LLC** IT company.
- - My main goal is to create intuitive and functional web applications that make people's lives easier through technology.
- - I actively work on real projects and gain experience.
- - I always strive to work in a team and improve code quality.
+<img src="./svg/section-01.svg" width="100%" alt="01 — About" />
 
-## 🛠️ Technologies and tools used:
+<table>
+<tr>
+<td width="62%" valign="top">
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,pug,sass,react,tailwindcss,typescript,bootstrap,git,github,vscode,vite&perline=9" />
-</p>
+I'm a **Frontend Software Engineer** at **Automatic Technology Solutions LLC**, working between Karshi and Tashkent, Uzbekistan.
 
-## 📈 GitHub Stats
+I build modern, scalable web applications with **React**, **Next.js** and **TypeScript** — interfaces that feel fast, read clearly and stay easy to change as the product grows.
 
-<p>
-  <img src="https://readme-stats.clckblog.space/api?username=aslbekDev07&show_icons=true&theme=radical" alt="GitHub stats" />
-  <img src="https://readme-stats.clckblog.space/api/top-langs/?username=aslbekDev07&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+I care about the details users never notice when they're right: consistent spacing, predictable state, accessible markup and code a teammate can pick up without a walkthrough.
 
-<p>
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=aslbekDev07&layout=compact&theme=radical" alt="aslbekDev07" />
-</p>
+</td>
+<td width="38%" valign="top">
 
-## 📫 Contact Me
+<sub><code>ROLE</code></sub><br />
+Frontend Software Engineer
 
- [![LinkedIn](https://img.shields.io/badge/linkedin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asilbek-suvonov-31131a373)
- [![gmail](https://img.shields.io/badge/gmail-orange?style=for-the-badge&logo=gmail&logoColor=white)](https://asilbeksuvonov43@gmail.com)
- [![telegram](https://img.shields.io/badge/telegram-1DA1F2?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/aslbekDev_07) 
- [![instagram](https://img.shields.io/badge/instagram-black?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/1_aslbek_07)
+<sub><code>COMPANY</code></sub><br />
+Automatic Technology Solutions LLC
 
+<sub><code>BASED IN</code></sub><br />
+Karshi · Tashkent, Uzbekistan
 
+<sub><code>FOCUS</code></sub><br />
+React · Next.js · TypeScript
+
+</td>
+</tr>
+</table>
+
+<br />
+
+<img src="./svg/section-02.svg" width="100%" alt="02 — Tech Stack" />
+
+<table>
+<tr>
+<td width="140"><sub><code>LANGUAGES</code></sub></td>
+<td><img src="https://skillicons.dev/icons?i=ts,js,html,css&theme=dark" height="44" alt="TypeScript, JavaScript, HTML, CSS" /></td>
+</tr>
+<tr>
+<td><sub><code>FRAMEWORKS</code></sub></td>
+<td><img src="https://skillicons.dev/icons?i=react,nextjs,vite&theme=dark" height="44" alt="React, Next.js, Vite" /></td>
+</tr>
+<tr>
+<td><sub><code>STYLING</code></sub></td>
+<td><img src="https://skillicons.dev/icons?i=tailwind,sass,bootstrap,pug&theme=dark" height="44" alt="Tailwind CSS, Sass, Bootstrap, Pug" /></td>
+</tr>
+<tr>
+<td><sub><code>TOOLING</code></sub></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,npm,vscode,figma&theme=dark" height="44" alt="Git, GitHub, npm, VS Code, Figma" /></td>
+</tr>
+</table>
+
+<br />
+
+<img src="./svg/section-03.svg" width="100%" alt="03 — Featured Work" />
+
+<img src="./svg/work.svg" width="100%" alt="Frontend Software Engineer at Automatic Technology Solutions LLC — production work lives in private repositories" />
+
+> [!NOTE]
+> My day-to-day work is in private company repositories, so it isn't listed here. Public projects will be featured in this section as they're released.
+
+<!--
+  Project card template — duplicate a row per public repository.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [project-name](https://github.com/aslbekDev07/project-name)
+One-sentence description of what it does and who it's for.
+
+<sub><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [project-name](https://github.com/aslbekDev07/project-name)
+One-sentence description of what it does and who it's for.
+
+<sub><code>React</code> <code>Vite</code></sub>
+
+</td>
+</tr>
+</table>
+-->
+
+<br />
+
+<img src="./svg/section-04.svg" width="100%" alt="04 — GitHub Activity" />
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=aslbekDev07&background=0B1530&border=1E2B4D&stroke=1E2B4D&ring=3B82F6&fire=60A5FA&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=60A5FA&sideLabels=94A3B8&dates=64748B&border_radius=16&card_width=820&disable_animations=true" width="100%" alt="GitHub contribution streak for aslbekDev07" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aslbekDev07&theme=transparent" width="49%" alt="GitHub stats for aslbekDev07" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aslbekDev07&theme=transparent" width="49%" alt="Top languages by commit for aslbekDev07" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aslbekDev07&theme=transparent" width="100%" alt="Contribution graph for aslbekDev07" />
+
+</div>
+
+<br />
+
+<img src="./svg/section-05.svg" width="100%" alt="05 — Contact" />
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<br />
+<a href="https://www.linkedin.com/in/asilbek-suvonov-31131a373"><img src="https://img.shields.io/badge/LinkedIn-0B1530?style=for-the-badge&logoColor=60A5FA" alt="LinkedIn" /></a>
+<br /><sub>Professional profile</sub>
+<br /><br />
+</td>
+<td width="34%" align="center" valign="top">
+<br />
+<a href="mailto:asilbeksuvonov43@gmail.com"><img src="https://img.shields.io/badge/Email-0B1530?style=for-the-badge&logo=gmail&logoColor=60A5FA" alt="Email" /></a>
+<br /><sub>asilbeksuvonov43@gmail.com</sub>
+<br /><br />
+</td>
+<td width="33%" align="center" valign="top">
+<br />
+<a href="https://t.me/aslbekDev_07"><img src="https://img.shields.io/badge/Telegram-0B1530?style=for-the-badge&logo=telegram&logoColor=60A5FA" alt="Telegram" /></a>
+<br /><sub>@aslbekDev_07</sub>
+<br /><br />
+</td>
+</tr>
+</table>
+
+<br />
+
+<img src="./svg/footer.svg" width="100%" alt="Every interface is a promise to the person using it. I build to keep it." />

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Asilbek Suvonov — Frontend Software Engineer</title>
+  <desc id="desc">Profile banner for Asilbek Suvonov, Frontend Software Engineer based in Karshi and Tashkent, Uzbekistan.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050A18"/>
+      <stop offset="0.55" stop-color="#0A1530"/>
+      <stop offset="1" stop-color="#0C1B3F"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.82" cy="0.12" r="0.55">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.08" cy="1" r="0.5">
+      <stop offset="0" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#93C5FD"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#60A5FA" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F1B36" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#0A1226" stop-opacity="0.92"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1E3A8A" stroke-opacity="0.35" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="fade" cx="0.7" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask"><rect width="1200" height="420" fill="url(#fade)"/></mask>
+    <clipPath id="frame"><rect width="1200" height="420" rx="24"/></clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .pulse { animation: pulse 7s ease-in-out infinite; }
+      .caret { animation: blink 1.1s steps(1) infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.75; } 50% { opacity: 1; } }
+      @keyframes blink { 0%, 50% { opacity: 1; } 50.01%, 100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .pulse, .caret { animation: none; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="url(#bg)"/>
+    <rect width="1200" height="420" fill="url(#grid)" mask="url(#gridMask)"/>
+    <rect class="pulse" width="1200" height="420" fill="url(#glowA)"/>
+    <rect width="1200" height="420" fill="url(#glowB)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="23.5" fill="none" stroke="#1E2B4D"/>
+  <rect x="300" y="0" width="600" height="1" fill="url(#hair)"/>
+
+  <!-- Left: identity -->
+  <g class="sans">
+    <rect x="72" y="92" width="268" height="32" rx="16" fill="#0F2150" stroke="#1D4ED8" stroke-opacity="0.6"/>
+    <circle cx="92" cy="108" r="4" fill="#60A5FA"/>
+    <text x="106" y="113" font-size="13" font-weight="600" letter-spacing="1.6" fill="#BFDBFE">FRONTEND SOFTWARE ENGINEER</text>
+
+    <text x="70" y="200" font-size="64" font-weight="700" letter-spacing="-1.5" fill="url(#name)">Asilbek Suvonov</text>
+
+    <text x="72" y="248" font-size="21" fill="#94A3B8">Building modern, scalable web applications</text>
+    <text x="72" y="278" font-size="21" fill="#94A3B8">with <tspan fill="#E2E8F0" font-weight="600">React</tspan>, <tspan fill="#E2E8F0" font-weight="600">Next.js</tspan> and <tspan fill="#E2E8F0" font-weight="600">TypeScript</tspan>.</text>
+
+    <g transform="translate(72 322)">
+      <path d="M8 0C3.6 0 0 3.5 0 7.9 0 13.8 8 21 8 21s8-7.2 8-13.1C16 3.5 12.4 0 8 0zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z" fill="#60A5FA"/>
+      <text x="28" y="16" font-size="16" fill="#CBD5E1">Karshi · Tashkent, Uzbekistan</text>
+    </g>
+  </g>
+
+  <!-- Right: code card -->
+  <g transform="translate(730 78)">
+    <rect width="400" height="264" rx="16" fill="url(#card)" stroke="#22335C"/>
+    <rect x="0.5" y="0.5" width="399" height="40" rx="15.5" fill="#0B1430" fill-opacity="0.6"/>
+    <rect x="0" y="40" width="400" height="1" fill="#22335C"/>
+    <circle cx="22" cy="21" r="5" fill="#334155"/>
+    <circle cx="40" cy="21" r="5" fill="#334155"/>
+    <circle cx="58" cy="21" r="5" fill="#334155"/>
+    <text class="mono" x="200" y="26" font-size="13" fill="#64748B" text-anchor="middle">engineer.ts</text>
+
+    <g class="mono" font-size="15">
+      <text x="24" y="78"><tspan fill="#475569">1</tspan><tspan x="52" fill="#C084FC">const</tspan><tspan fill="#E2E8F0"> engineer </tspan><tspan fill="#64748B">=</tspan><tspan fill="#E2E8F0"> {</tspan></text>
+      <text x="24" y="106"><tspan fill="#475569">2</tspan><tspan x="72" fill="#7DD3FC">name</tspan><tspan fill="#64748B">: </tspan><tspan fill="#86EFAC">"Asilbek Suvonov"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="24" y="134"><tspan fill="#475569">3</tspan><tspan x="72" fill="#7DD3FC">role</tspan><tspan fill="#64748B">: </tspan><tspan fill="#86EFAC">"Frontend Engineer"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="24" y="162"><tspan fill="#475569">4</tspan><tspan x="72" fill="#7DD3FC">stack</tspan><tspan fill="#64748B">: [</tspan><tspan fill="#86EFAC">"React"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#86EFAC">"Next.js"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="24" y="190"><tspan fill="#475569">5</tspan><tspan x="122" fill="#86EFAC">"TypeScript"</tspan><tspan fill="#64748B">],</tspan></text>
+      <text x="24" y="218"><tspan fill="#475569">6</tspan><tspan x="72" fill="#7DD3FC">focus</tspan><tspan fill="#64748B">: </tspan><tspan fill="#86EFAC">"scalable UI"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="24" y="246"><tspan fill="#475569">7</tspan><tspan x="52" fill="#E2E8F0">};</tspan></text>
+    </g>
+    <rect class="caret" x="76" y="233" width="9" height="17" fill="#60A5FA"/>
+  </g>
+
+  <!-- Footer strip -->
+  <g class="mono" font-size="12" fill="#475569" letter-spacing="1.2">
+    <text x="72" y="388">GITHUB.COM/ASLBEKDEV07</text>
+    <text x="1128" y="388" text-anchor="end">REACT · NEXT.JS · TYPESCRIPT</text>
+  </g>
+</svg>
